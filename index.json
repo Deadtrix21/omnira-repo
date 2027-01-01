@@ -6,7 +6,7 @@
       "id": "org.omnira.en.pornhub",
       "name": "Pornhub",
       "lang": "en",
-      "version": 6,
+      "version": 7,
       "abi": 1,
       "nsfw": true,
       "origins": [
@@ -16,8 +16,8 @@
         "https://pix-cdn77.phncdn.com",
         "https://ei.phncdn.com"
       ],
-      "wasm_url": "https://raw.githubusercontent.com/Deadtrix21/omnira-repo/main/v6/wasm/org.omnira.en.pornhub.wasm",
-      "sha256": "9f4926293cf6dc8e01381e57652af32775f759236dd55b0c273a556f90122510",
+      "wasm_url": "https://raw.githubusercontent.com/Deadtrix21/omnira-repo/main/v7/wasm/org.omnira.en.pornhub.wasm",
+      "sha256": "ba365b02bf10b92923d958f86d010343a70806b933c3f29f3cc9c24b4a02a61c",
       "icon_url": null,
       "supportedTypes": [
         "movie"
@@ -28,7 +28,7 @@
       "id": "org.omnira.en.porntrex",
       "name": "PornTrex",
       "lang": "en",
-      "version": 6,
+      "version": 7,
       "abi": 1,
       "nsfw": true,
       "origins": [
@@ -37,8 +37,8 @@
       "cover_origins": [
         "https://www.porntrex.com"
       ],
-      "wasm_url": "https://raw.githubusercontent.com/Deadtrix21/omnira-repo/main/v6/wasm/org.omnira.en.porntrex.wasm",
-      "sha256": "c1a16bb5767df9624afa78d08b95925d1ae890f048be3f5e218bbd85ee6f1116",
+      "wasm_url": "https://raw.githubusercontent.com/Deadtrix21/omnira-repo/main/v7/wasm/org.omnira.en.porntrex.wasm",
+      "sha256": "9d035bb13f582c3d70a6371f71da35d465cee5a6cbb216e841fbca7cad7f2277",
       "icon_url": null,
       "supportedTypes": [
         "movie"
@@ -49,7 +49,7 @@
       "id": "org.omnira.en.rule34gen",
       "name": "Rule34Gen",
       "lang": "en",
-      "version": 6,
+      "version": 7,
       "abi": 1,
       "nsfw": true,
       "origins": [
@@ -58,8 +58,8 @@
       "cover_origins": [
         "https://rule34gen.com"
       ],
-      "wasm_url": "https://raw.githubusercontent.com/Deadtrix21/omnira-repo/main/v6/wasm/org.omnira.en.rule34gen.wasm",
-      "sha256": "25e81c9d30f9c55c12f58a8c1e8bf757cce1f3bb058ed442741550f5959bcfc3",
+      "wasm_url": "https://raw.githubusercontent.com/Deadtrix21/omnira-repo/main/v7/wasm/org.omnira.en.rule34gen.wasm",
+      "sha256": "aeb96135ea3468e0243d1d00554b0d7ddae6163ec19ac0bc41c8ba33240870f4",
       "icon_url": null,
       "supportedTypes": [
         "movie"
@@ -70,7 +70,7 @@
       "id": "org.omnira.en.rule34video",
       "name": "Rule34Video",
       "lang": "en",
-      "version": 6,
+      "version": 7,
       "abi": 1,
       "nsfw": true,
       "origins": [
@@ -79,8 +79,8 @@
       "cover_origins": [
         "https://rule34video.com"
       ],
-      "wasm_url": "https://raw.githubusercontent.com/Deadtrix21/omnira-repo/main/v6/wasm/org.omnira.en.rule34video.wasm",
-      "sha256": "55a819531fa2e2f0eef39de081f82c54bf57416962f0f9eb089dc5218342013b",
+      "wasm_url": "https://raw.githubusercontent.com/Deadtrix21/omnira-repo/main/v7/wasm/org.omnira.en.rule34video.wasm",
+      "sha256": "4d33d5f03f3733453c70fd0bb185429882c09c637a6a0409f5a92a91aac3ef08",
       "icon_url": null,
       "supportedTypes": [
         "movie"
