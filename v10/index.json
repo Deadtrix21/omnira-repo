@@ -1,0 +1,93 @@
+{
+  "repo_version": 1,
+  "name": "Deadtrix",
+  "sources": [
+    {
+      "id": "org.omnira.en.pornhub",
+      "name": "Pornhub",
+      "lang": "en",
+      "version": 10,
+      "abi": 1,
+      "nsfw": false,
+      "origins": [
+        "https://www.pornhub.com"
+      ],
+      "cover_origins": [
+        "https://pix-cdn77.phncdn.com",
+        "https://pix-fl.phncdn.com",
+        "https://ei.phncdn.com",
+        "https://ci.phncdn.com"
+      ],
+      "wasm_url": "https://raw.githubusercontent.com/Deadtrix21/omnira-repo/main/v10/wasm/org.omnira.en.pornhub.wasm",
+      "sha256": "7abbd9abab791b3008e4624a1a09af8a631d86da4c9f660382b843d27ecf7229",
+      "icon_url": null,
+      "supportedTypes": [
+        "movie"
+      ],
+      "description": "Search and browse Pornhub video pages. Playback lists the HLS qualities the page itself advertises."
+    },
+    {
+      "id": "org.omnira.en.porntrex",
+      "name": "PornTrex",
+      "lang": "en",
+      "version": 10,
+      "abi": 1,
+      "nsfw": false,
+      "origins": [
+        "https://www.porntrex.com"
+      ],
+      "cover_origins": [
+        "https://www.porntrex.com"
+      ],
+      "wasm_url": "https://raw.githubusercontent.com/Deadtrix21/omnira-repo/main/v10/wasm/org.omnira.en.porntrex.wasm",
+      "sha256": "9f335e1327b962ccbdb2d488edfdd9e9b9d9d8d0e8b26f0121cd3485d0cd4d9a",
+      "icon_url": null,
+      "supportedTypes": [
+        "movie"
+      ],
+      "description": "Browse and search PornTrex's MP4 videos. Select a quality to play the file the player page itself advertises."
+    },
+    {
+      "id": "org.omnira.en.rule34gen",
+      "name": "Rule34Gen",
+      "lang": "en",
+      "version": 10,
+      "abi": 1,
+      "nsfw": false,
+      "origins": [
+        "https://rule34gen.com"
+      ],
+      "cover_origins": [
+        "https://rule34gen.com"
+      ],
+      "wasm_url": "https://raw.githubusercontent.com/Deadtrix21/omnira-repo/main/v10/wasm/org.omnira.en.rule34gen.wasm",
+      "sha256": "389f48a94738994c319c26c040e2eb520fe510f2892e11453159e7e2dd33beac",
+      "icon_url": null,
+      "supportedTypes": [
+        "movie"
+      ],
+      "description": "Browse and search Rule34Gen's MP4 videos. Select a quality to play the file the player page itself advertises."
+    },
+    {
+      "id": "org.omnira.en.rule34video",
+      "name": "Rule34Video",
+      "lang": "en",
+      "version": 10,
+      "abi": 1,
+      "nsfw": false,
+      "origins": [
+        "https://rule34video.com"
+      ],
+      "cover_origins": [
+        "https://rule34video.com"
+      ],
+      "wasm_url": "https://raw.githubusercontent.com/Deadtrix21/omnira-repo/main/v10/wasm/org.omnira.en.rule34video.wasm",
+      "sha256": "96e9a3c246b654f2c50ae63ef8191e180a19465e2be23be4300d9ef809f0e7c9",
+      "icon_url": null,
+      "supportedTypes": [
+        "movie"
+      ],
+      "description": "Browse and search Rule34Video's MP4 videos. Select a quality to play the file the player page itself advertises."
+    }
+  ]
+}
